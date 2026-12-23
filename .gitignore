@@ -1,0 +1,8 @@
+bin/
+dist/
+*.user
+*.suo
+.vs/
+*.log
+config.ini
+browser-extension.pem
