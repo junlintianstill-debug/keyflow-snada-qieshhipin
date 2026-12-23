@@ -38,6 +38,7 @@ if (Test-Path $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
 New-Item -ItemType Directory -Force $stage | Out-Null
 Copy-Item $exe, (Join-Path $root 'media_bridge.ps1'), (Join-Path $root 'README.md'), (Join-Path $root 'LICENSE'), $crx $stage
 Copy-Item (Join-Path $root 'browser-extension') (Join-Path $stage 'browser-extension') -Recurse
+if (Test-Path (Join-Path $root 'docs')) { Copy-Item (Join-Path $root 'docs') (Join-Path $stage 'docs') -Recurse }
 foreach ($extra in @('install.ps1', 'uninstall.ps1', '一键安装.bat', '一键卸载.bat')) {
     $p = Join-Path $root $extra
     if (Test-Path -LiteralPath $p) { Copy-Item -LiteralPath $p -Destination $stage }
