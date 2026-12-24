@@ -1,10 +1,20 @@
 # KeyFlow · 切歌中枢
 
+![GitHub stars](https://img.shields.io/github/stars/junlintianstill-debug/keyflow-snada-qieshhipin?style=social)
+![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 **摸鱼神器**：把想听的视频网页或音乐软件放在后台，不用切屏幕、不用切窗口，按一下键就能 **上一首 / 下一首 / 暂停继续**。
 
 > Windows 全局切歌插件 · 轻量 · 本地运行 · 不联网 · MIT 开源
 >
 > 作者说明：本项目的代码、界面与文档由 AI 助手在用户需求下编写与维护，用户负责提出需求与验收。
+
+## 动画演示（纯代码生成）
+
+![KeyFlow 卡通演示动画：小猫上班听歌不用切窗口](docs/demo.gif)
+
+> 如果这个小工具让你上班/上课听歌更顺滑，欢迎点右上角 **Star** 支持一下，让更多需要的人能搜到它。
 
 ![KeyFlow 三步上手教程：先绑定按键，再绑定软件或网页，最后点电源开启](docs/tutorial.png)
 
@@ -222,6 +232,12 @@ node tests/live-bili.mjs       # 真实 B 站无播放列表页：下一首=推�
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## English
+
+**KeyFlow** is a lightweight, local-only Windows 10/11 global media switcher. Put a video page or music app in the background, bind uncommon keys (e.g. F9/F10/F11), drag a desktop shortcut / `.exe` or a browser tab / URL into the output box, then click the central power button — switch tracks or pause without leaving your current window. The optional Manifest V3 browser bridge (included) adds smart rules for Bilibili-style pages: with no playlist, Next opens the first non-ad recommendation and Previous goes back to the previous page. One-click installer, tutorial images and docs are included. If it helps you, a GitHub Star is appreciated.
 
 ---
 
